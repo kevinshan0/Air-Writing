@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Data: raw Sensor Logger exports (data/raw/*.zip) are committed so everyone has
+# the same recordings. Anything derived from them is rebuilt locally.
+data/raw/*
+!data/raw/*.zip
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Outputs
+figures/*
+!figures/.gitkeep
+checkpoints/
+runs/
+*.pt
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
